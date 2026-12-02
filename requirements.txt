@@ -1,0 +1,4 @@
+# Versions used to produce results/ (Python 3.13)
+numpy>=1.26  # tested 2.5.3
+scipy>=1.11  # tested 1.18.1
+matplotlib>=3.8  # tested 3.11.2

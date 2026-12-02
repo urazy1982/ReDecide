@@ -1,0 +1,227 @@
+{
+ "models": {
+  "BF16": "meta-llama/Llama-3.1-8B-Instruct",
+  "NVFP4": "nvidia/Llama-3.1-8B-Instruct-NVFP4"
+ },
+ "ids_equal_plan": true,
+ "ids_are_intact_step5_batches": true,
+ "items": 128,
+ "inputs_identical_across_arms": [
+  128,
+  128
+ ],
+ "checks": {
+  "seal_ok": 8,
+  "rows": 4096,
+  "finite": 4096,
+  "greedy_is_option": 2048,
+  "greedy_equals_choice": 2014,
+  "greedy_records": 2048
+ },
+ "arms": {
+  "BF16": {
+   "A": {
+    "choice": [
+     29,
+     768
+    ],
+    "correctness": [
+     7,
+     768
+    ],
+    "choice_jk": [
+     3.7760416666666665,
+     [
+      2.1711508410725098,
+      5.380932492260823
+     ]
+    ],
+    "correct_by_start": [
+     45,
+     45,
+     47,
+     46
+    ],
+    "within": [
+     8,
+     512
+    ],
+    "items_any_change": 8,
+    "cached_first_by_order": {
+     "ABBA": 32.875,
+     "BAAB": 218.75
+    },
+    "token": [
+     26,
+     768
+    ],
+    "token_within": [
+     10,
+     512
+    ],
+    "order_strata": {
+     "mixed": [
+      22,
+      512
+     ],
+     "ABBA": [
+      3,
+      128
+     ],
+     "BAAB": [
+      4,
+      128
+     ]
+    }
+   },
+   "B": {
+    "choice": [
+     33,
+     768
+    ],
+    "correctness": [
+     10,
+     768
+    ],
+    "choice_jk": [
+     4.296875,
+     [
+      2.1436880105034235,
+      6.450061989496576
+     ]
+    ],
+    "correct_by_start": [
+     46,
+     46,
+     46,
+     46
+    ],
+    "within": [
+     11,
+     512
+    ],
+    "items_any_change": 9,
+    "cached_first_by_order": {
+     "ABBA": 0.0,
+     "BAAB": 0.0
+    },
+    "order_strata": {
+     "mixed": [
+      26,
+      512
+     ],
+     "ABBA": [
+      4,
+      128
+     ],
+     "BAAB": [
+      3,
+      128
+     ]
+    }
+   }
+  },
+  "NVFP4": {
+   "A": {
+    "choice": [
+     190,
+     768
+    ],
+    "correctness": [
+     55,
+     768
+    ],
+    "choice_jk": [
+     24.739583333333336,
+     [
+      14.191164443201226,
+      35.28800222346544
+     ]
+    ],
+    "correct_by_start": [
+     45,
+     49,
+     44,
+     49
+    ],
+    "within": [
+     85,
+     512
+    ],
+    "items_any_change": 51,
+    "cached_first_by_order": {
+     "ABBA": 32.875,
+     "BAAB": 218.75
+    },
+    "token": [
+     195,
+     768
+    ],
+    "token_within": [
+     87,
+     512
+    ],
+    "order_strata": {
+     "mixed": [
+      134,
+      512
+     ],
+     "ABBA": [
+      23,
+      128
+     ],
+     "BAAB": [
+      33,
+      128
+     ]
+    }
+   },
+   "B": {
+    "choice": [
+     142,
+     768
+    ],
+    "correctness": [
+     33,
+     768
+    ],
+    "choice_jk": [
+     18.489583333333336,
+     [
+      2.2809805147131517,
+      34.698186151953514
+     ]
+    ],
+    "correct_by_start": [
+     46,
+     46,
+     44,
+     45
+    ],
+    "within": [
+     7,
+     512
+    ],
+    "items_any_change": 39,
+    "cached_first_by_order": {
+     "ABBA": 0.0,
+     "BAAB": 0.0
+    },
+    "order_strata": {
+     "mixed": [
+      83,
+      512
+     ],
+     "ABBA": [
+      24,
+      128
+     ],
+     "BAAB": [
+      35,
+      128
+     ]
+    }
+   }
+  }
+ }
+}

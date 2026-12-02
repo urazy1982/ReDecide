@@ -1,0 +1,66 @@
+{
+  "Step6": {
+    "A0_A": {
+      "choice": 9176,
+      "correctness": 4591,
+      "greedy_token": 73,
+      "denominator": 46080
+    },
+    "A0_B": {
+      "choice": 8131,
+      "correctness": 3970,
+      "greedy_token": null,
+      "denominator": 46080
+    },
+    "A1_A": {
+      "choice": 8623,
+      "correctness": 4054,
+      "greedy_token": 122,
+      "denominator": 46080
+    },
+    "A1_B": {
+      "choice": 8603,
+      "correctness": 4087,
+      "greedy_token": null,
+      "denominator": 46080
+    },
+    "A2_A": {
+      "choice": 8289,
+      "correctness": 4003,
+      "greedy_token": 102,
+      "denominator": 46080
+    },
+    "A2_B": {
+      "choice": 8382,
+      "correctness": 4100,
+      "greedy_token": null,
+      "denominator": 46080
+    }
+  },
+  "Llama": {
+    "BF16_A": {
+      "choice": 29,
+      "correctness": 7,
+      "greedy_token": 26,
+      "denominator": 768
+    },
+    "BF16_B": {
+      "choice": 33,
+      "correctness": 10,
+      "greedy_token": null,
+      "denominator": 768
+    },
+    "NVFP4_A": {
+      "choice": 190,
+      "correctness": 55,
+      "greedy_token": 195,
+      "denominator": 768
+    },
+    "NVFP4_B": {
+      "choice": 142,
+      "correctness": 33,
+      "greedy_token": null,
+      "denominator": 768
+    }
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "step4": {
+    "audit": {
+      "archive_sha256": "0f6fee10442eff1d0a6f3b2ad9f81c5292d5f12e97ac7e9190a7bd253c7b2602",
+      "rows": 40960,
+      "sealed_file_hashes": 240
+    },
+    "groups": {
+      "BF16_A": {
+        "restart_choice": {
+          "estimate_pct": 1.4226973684210558,
+          "se_pp": 0.04728790848217251,
+          "ci95_pct": [
+            1.32372263848521,
+            1.5216720983569016
+          ],
+          "n_starts": 20,
+          "count": 2768,
+          "denominator": 194560
+        },
+        "restart_correctness": {
+          "estimate_pct": 0.8197985197368424,
+          "se_pp": 0.04162080557214281,
+          "ci95_pct": [
+            0.7326851725104961,
+            0.9069118669631886
+          ],
+          "n_starts": 20,
+          "count": 1595,
+          "denominator": 194560
+        },
+        "accuracy": {
+          "estimate_pct": 46.2158203125,
+          "se_pp": 0.05527677917878855,
+          "ci95_pct": [
+            46.10012468402858,
+            46.33151594097142
+          ],
+          "n_starts": 20
+        }
+      },
+      "NVFP4_A": {
+        "restart_choice": {
+          "estimate_pct": 17.33347039473681,
+          "se_pp": 0.5275193953011047,
+          "ci95_pct": [
+            16.229359611204675,
+            18.437581178268946
+          ],
+          "n_starts": 20,
+          "count": 33724,
+          "denominator": 194560
+        },
+        "restart_correctness": {
+          "estimate_pct": 8.551089638157896,
+          "se_pp": 0.3089898004199208,
+          "ci95_pct": [
+            7.904366553312178,
+            9.197812723003612
+          ],
+          "n_starts": 20,
+          "count": 16637,
+          "denominator": 194560
+        },
+        "accuracy": {
+          "estimate_pct": 42.7978515625,
+          "se_pp": 0.09940735730541446,
+          "ci95_pct": [
+            42.58978957247461,
+            43.00591355252539
+          ],
+          "n_starts": 20
+        }
+      }
+    },
+    "contrasts": {
+      "A_restart_choice_NVFP4_minus_BF16": {
+        "estimate_pp": 15.910773026315756,
+        "ci95_pp": [
+          14.803420449335816,
+          17.018125603295694
+        ],
+        "df": 19.305336625690018
+      },
+      "A_restart_correctness_NVFP4_minus_BF16": {
+        "estimate_pp": 7.731291118421053,
+        "ci95_pp": [
+          7.080270031410704,
+          8.382312205431402
+        ],
+        "df": 19.68924452404168
+      }
+    }
+  },
+  "step5": {
+    "audit": {
+      "archive_sha256": "41bc566a278c79cd7f34a4a03faebdc5e88351f0102bfca26f385c74e4039b47",
+      "rows": 163840,
+      "sealed_file_hashes": 280
+    },
+    "groups": {
+      "NVFP4_B": {
+        "restart_choice": {
+          "estimate_pct": 18.18667763157898,
+          "se_pp": 0.44194117737869165,
+          "ci95_pct": [
+            17.26168411669185,
+            19.111671146466115
+          ],
+          "n_starts": 20,
+          "count": 35384,
+          "denominator": 194560
+        },
+        "within_choice": {
+          "estimate_pct": 4.1015625,
+          "se_pp": 0.23055323635416597,
+          "ci95_pct": [
+            3.619009030489047,
+            4.584115969510953
+          ],
+          "n_starts": 20,
+          "count": 840,
+          "denominator": 20480
+        },
+        "restart_correctness": {
+          "estimate_pct": 8.757709703947372,
+          "se_pp": 0.2689224997154406,
+          "ci95_pct": [
+            8.194848443271342,
+            9.3205709646234
+          ],
+          "n_starts": 20,
+          "count": 17039,
+          "denominator": 194560
+        },
+        "within_correctness": {
+          "estimate_pct": 2.1875,
+          "se_pp": 0.13745104634690328,
+          "ci95_pct": [
+            1.89981165369234,
+            2.4751883463076596
+          ],
+          "n_starts": 20,
+          "count": 448,
+          "denominator": 20480
+        },
+        "accuracy": {
+          "estimate_pct": 43.1494140625,
+          "se_pp": 0.11881979795763437,
+          "ci95_pct": [
+            42.90072136723474,
+            43.39810675776526
+          ],
+          "n_starts": 20
+        }
+      },
+      "NVFP4_A": {
+        "restart_choice": {
+          "estimate_pct": 19.739925986842117,
+          "se_pp": 0.2220878083023569,
+          "ci95_pct": [
+            19.27509086187446,
+            20.20476111180977
+          ],
+          "n_starts": 20,
+          "count": 38406,
+          "denominator": 194560
+        },
+        "within_choice": {
+          "estimate_pct": 10.3857421875,
+          "se_pp": 1.6329843146852305,
+          "ci95_pct": [
+            6.967866736392344,
+            13.803617638607655
+          ],
+          "n_starts": 20,
+          "count": 2127,
+          "denominator": 20480
+        },
+        "restart_correctness": {
+          "estimate_pct": 9.573910361842122,
+          "se_pp": 0.1869429620993769,
+          "ci95_pct": [
+            9.182634245365785,
+            9.96518647831846
+          ],
+          "n_starts": 20,
+          "count": 18627,
+          "denominator": 194560
+        },
+        "within_correctness": {
+          "estimate_pct": 5.048828125,
+          "se_pp": 0.8068850086186581,
+          "ci95_pct": [
+            3.3599983928196937,
+            6.737657857180307
+          ],
+          "n_starts": 20,
+          "count": 1034,
+          "denominator": 20480
+        },
+        "accuracy": {
+          "estimate_pct": 42.8466796875,
+          "se_pp": 0.14892683448451982,
+          "ci95_pct": [
+            42.53497224057701,
+            43.15838713442299
+          ],
+          "n_starts": 20
+        }
+      },
+      "BF16_A": {
+        "restart_choice": {
+          "estimate_pct": 1.383120888157898,
+          "se_pp": 0.05703694409204253,
+          "ci95_pct": [
+            1.263741192183311,
+            1.5025005841324848
+          ],
+          "n_starts": 20,
+          "count": 2691,
+          "denominator": 194560
+        },
+        "within_choice": {
+          "estimate_pct": 0.9912109375,
+          "se_pp": 0.11647324650270081,
+          "ci95_pct": [
+            0.7474296308748188,
+            1.2349922441251813
+          ],
+          "n_starts": 20,
+          "count": 203,
+          "denominator": 20480
+        },
+        "restart_correctness": {
+          "estimate_pct": 0.7971833881578951,
+          "se_pp": 0.049598725516944865,
+          "ci95_pct": [
+            0.6933720625829344,
+            0.9009947137328559
+          ],
+          "n_starts": 20,
+          "count": 1551,
+          "denominator": 194560
+        },
+        "within_correctness": {
+          "estimate_pct": 0.5517578125,
+          "se_pp": 0.0792967610634066,
+          "ci95_pct": [
+            0.3857877841576218,
+            0.7177278408423782
+          ],
+          "n_starts": 20,
+          "count": 113,
+          "denominator": 20480
+        },
+        "accuracy": {
+          "estimate_pct": 46.1865234375,
+          "se_pp": 0.05132151480382122,
+          "ci95_pct": [
+            46.079106272506934,
+            46.293940602493066
+          ],
+          "n_starts": 20
+        }
+      },
+      "BF16_B": {
+        "restart_choice": {
+          "estimate_pct": 1.38671875,
+          "se_pp": 0.061464532726096574,
+          "ci95_pct": [
+            1.258072004511313,
+            1.5153654954886868
+          ],
+          "n_starts": 20,
+          "count": 2698,
+          "denominator": 194560
+        },
+        "within_choice": {
+          "estimate_pct": 0.49804687499999994,
+          "se_pp": 0.048518756785095145,
+          "ci95_pct": [
+            0.39649594995880943,
+            0.5995978000411905
+          ],
+          "n_starts": 20,
+          "count": 102,
+          "denominator": 20480
+        },
+        "restart_correctness": {
+          "estimate_pct": 0.8054070723684182,
+          "se_pp": 0.04277793440982412,
+          "ci95_pct": [
+            0.7158718266507554,
+            0.894942318086081
+          ],
+          "n_starts": 20,
+          "count": 1567,
+          "denominator": 194560
+        },
+        "within_correctness": {
+          "estimate_pct": 0.263671875,
+          "se_pp": 0.03821815675374445,
+          "ci95_pct": [
+            0.18368035359926552,
+            0.3436633964007345
+          ],
+          "n_starts": 20,
+          "count": 54,
+          "denominator": 20480
+        },
+        "accuracy": {
+          "estimate_pct": 46.1865234375,
+          "se_pp": 0.04829842203752377,
+          "ci95_pct": [
+            46.0854336783855,
+            46.2876131966145
+          ],
+          "n_starts": 20
+        }
+      }
+    },
+    "contrasts": {
+      "A_restart_choice_NVFP4_minus_BF16": {
+        "estimate_pp": 18.356805098684216,
+        "ci95_pp": [
+          17.880628433157657,
+          18.83298176421078
+        ],
+        "df": 21.49552206678842
+      },
+      "A_within_choice_NVFP4_minus_BF16": {
+        "estimate_pp": 9.394531249999998,
+        "ci95_pp": [
+          5.970307295234885,
+          12.818755204765115
+        ],
+        "df": 19.193312836015867
+      },
+      "A_restart_correctness_NVFP4_minus_BF16": {
+        "estimate_pp": 8.776726973684228,
+        "ci95_pp": [
+          8.375254194708962,
+          9.178199752659493
+        ],
+        "df": 21.661704055750445
+      },
+      "A_within_correctness_NVFP4_minus_BF16": {
+        "estimate_pp": 4.4970703125,
+        "ci95_pp": [
+          2.8022784971747665,
+          6.191862127825234
+        ],
+        "df": 19.366970110497032
+      },
+      "B_restart_choice_NVFP4_minus_BF16": {
+        "estimate_pp": 16.799958881578984,
+        "ci95_pp": [
+          15.868409999734117,
+          17.73150776342385
+        ],
+        "df": 19.734753002805313
+      },
+      "B_within_choice_NVFP4_minus_BF16": {
+        "estimate_pp": 3.603515625,
+        "ci95_pp": [
+          3.1130893408371234,
+          4.093941909162876
+        ],
+        "df": 20.679614103156947
+      },
+      "B_restart_correctness_NVFP4_minus_BF16": {
+        "estimate_pp": 7.952302631578953,
+        "ci95_pp": [
+          7.384215944164096,
+          8.520389318993809
+        ],
+        "df": 19.96092823960772
+      },
+      "B_within_correctness_NVFP4_minus_BF16": {
+        "estimate_pp": 1.923828125,
+        "ci95_pp": [
+          1.6278958613733407,
+          2.2197603886266593
+        ],
+        "df": 21.92037686064577
+      },
+      "BF16_restart_choice_A_minus_B": {
+        "estimate_pct": -0.0035978618421020347,
+        "se_pp": 0.05694561011607129,
+        "ci95_pct": [
+          -0.12278639360799638,
+          0.1155906699237923
+        ],
+        "n_starts": 20
+      },
+      "BF16_within_choice_A_minus_B": {
+        "estimate_pct": 0.4931640625,
+        "se_pp": 0.13357579705614644,
+        "ci95_pct": [
+          0.21358670617472295,
+          0.772741418825277
+        ],
+        "n_starts": 20
+      },
+      "BF16_restart_correctness_A_minus_B": {
+        "estimate_pct": -0.00822368421052308,
+        "se_pp": 0.04849001174033896,
+        "ci95_pct": [
+          -0.10971444518159384,
+          0.09326707676054767
+        ],
+        "n_starts": 20
+      },
+      "BF16_within_correctness_A_minus_B": {
+        "estimate_pct": 0.2880859375,
+        "se_pp": 0.09250252602222488,
+        "ci95_pct": [
+          0.09447592544195281,
+          0.48169594955804723
+        ],
+        "n_starts": 20
+      },
+      "NVFP4_restart_choice_A_minus_B": {
+        "estimate_pct": 1.5532483552631349,
+        "se_pp": 0.4177295594620654,
+        "ci95_pct": [
+          0.6789303390716461,
+          2.4275663714546236
+        ],
+        "n_starts": 20
+      },
+      "NVFP4_within_choice_A_minus_B": {
+        "estimate_pct": 6.284179687499999,
+        "se_pp": 1.5609617190097234,
+        "ci95_pct": [
+          3.0170492616021045,
+          9.551310113397895
+        ],
+        "n_starts": 20
+      },
+      "NVFP4_restart_correctness_A_minus_B": {
+        "estimate_pct": 0.8162006578947523,
+        "se_pp": 0.2858121005700377,
+        "ci95_pct": [
+          0.2179890563606968,
+          1.414412259428808
+        ],
+        "n_starts": 20
+      },
+      "NVFP4_within_correctness_A_minus_B": {
+        "estimate_pct": 2.861328125,
+        "se_pp": 0.7802889082168777,
+        "ci95_pct": [
+          1.228164670714078,
+          4.494491579285922
+        ],
+        "n_starts": 20
+      }
+    }
+  },
+  "step4_step5_frozen_inputs_and_gold_byte_identical": true,
+  "method": "Fixed-panel conditional approximate 95% t intervals. Restart U-statistic uses delete-one-process jackknife pseudovalues (20 fresh starts per arm). Within and accuracy use per-process means. Between arms Welch, between routes paired process contrasts. No independent-binomial interval; assumes sufficiently exchangeable starts; no population-item or different-device inference; descriptive post-acquisition analysis; no multiplicity adjustment."
+}
